@@ -45,7 +45,7 @@
   <script defer src="static/js/index.js"></script>
 
   <style>
-    .results-table { font-size: 0.9rem; margin: 0 auto; }
+    .results-table { font-size: 0.8rem; margin: 0 auto; }
     .results-table th, .results-table td { text-align: center !important; vertical-align: middle; }
     .results-table tr.ours td { font-weight: 700; background: #fff7d6; }
     .figure-caption { font-size: 0.95rem; color: #555; margin-top: 0.75rem; }
@@ -186,31 +186,34 @@
   <!-- Quantitative results -->
   <section class="section hero is-light">
     <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered">Quantitative Results on MLED</h2>
+      <h2 class="title is-3 has-text-centered">Quantitative Results</h2>
       <div class="table-container">
         <table class="table is-bordered is-narrow is-hoverable results-table">
           <thead>
             <tr>
-              <th>Method</th>
-              <th>LVE&darr;<br><small>&times;10<sup>-4</sup></small></th>
-              <th>EVE&darr;<br><small>&times;10<sup>-5</sup></small></th>
-              <th>FDD&darr;<br><small>&times;10<sup>-6</sup></small></th>
-              <th>LSE-D&darr;</th>
-              <th>LSE-C&uarr;</th>
+              <th rowspan="2">Method</th>
+              <th colspan="5">MLED</th>
+              <th colspan="3">RAVDESS</th>
+              <th colspan="3">UTeMo</th>
+            </tr>
+            <tr>
+              <th>LVE&darr;<br><small>&times;10<sup>-4</sup></small></th><th>EVE&darr;<br><small>&times;10<sup>-5</sup></small></th><th>FDD&darr;<br><small>&times;10<sup>-6</sup></small></th><th>LSE-D&darr;</th><th>LSE-C&uarr;</th>
+              <th>LVE&darr;<br><small>&times;10<sup>-5</sup></small></th><th>EVE&darr;<br><small>&times;10<sup>-6</sup></small></th><th>FDD&darr;<br><small>&times;10<sup>-7</sup></small></th>
+              <th>LVE&darr;<br><small>&times;10<sup>-5</sup></small></th><th>EVE&darr;<br><small>&times;10<sup>-6</sup></small></th><th>FDD&darr;<br><small>&times;10<sup>-7</sup></small></th>
             </tr>
           </thead>
           <tbody>
-            <tr><td>FaceFormer</td><td>1.5206</td><td>0.8012</td><td>1.0922</td><td>12.7539</td><td>0.5959</td></tr>
-            <tr><td>FaceDiffuser</td><td>1.7122</td><td>0.7943</td><td>0.7536</td><td>12.3705</td><td>0.7138</td></tr>
-            <tr><td>Imitator</td><td>1.4661</td><td>0.8533</td><td>1.3915</td><td>13.1527</td><td>0.5078</td></tr>
-            <tr><td>SelfTalk</td><td>1.4955</td><td>0.8529</td><td>0.5635</td><td>12.2059</td><td>0.7389</td></tr>
-            <tr><td>ProbTalk3D</td><td>1.6904</td><td>2.1323</td><td>1.4839</td><td>12.3889</td><td>0.7136</td></tr>
-            <tr><td>DEEPTalk</td><td>2.2470</td><td>3.0330</td><td>6.3342</td><td>12.3551</td><td>0.6461</td></tr>
-            <tr class="ours"><td>Ours</td><td>1.4342</td><td>0.7787</td><td>0.5456</td><td>12.1641</td><td>0.7520</td></tr>
+            <tr><td>FaceFormer</td><td>1.5206</td><td>0.8012</td><td>1.0922</td><td>12.7539</td><td>0.5959</td><td>4.8953</td><td>3.8190</td><td>3.3395</td><td>3.5083</td><td>2.6733</td><td>2.9962</td></tr>
+            <tr><td>FaceDiffuser</td><td>1.7122</td><td><u>0.7943</u></td><td>0.7536</td><td>12.3705</td><td>0.7138</td><td><u>4.1021</u></td><td>3.3193</td><td>2.7333</td><td><u>2.6744</u></td><td><u>2.2251</u></td><td>2.1717</td></tr>
+            <tr><td>Imitator</td><td><u>1.4661</u></td><td>0.8533</td><td>1.3915</td><td>13.1527</td><td>0.5078</td><td>4.9003</td><td>4.0539</td><td>4.0125</td><td>4.4062</td><td>2.4054</td><td>3.5277</td></tr>
+            <tr><td>SelfTalk</td><td>1.4955</td><td>0.8529</td><td><u>0.5635</u></td><td><u>12.2059</u></td><td><u>0.7389</u></td><td>5.1336</td><td><u>3.0058</u></td><td><u>1.6577</u></td><td>3.0766</td><td>2.3043</td><td><b>0.8633</b></td></tr>
+            <tr><td>ProbTalk3D</td><td>1.6904</td><td>2.1323</td><td>1.4839</td><td>12.3889</td><td>0.7136</td><td>10.0809</td><td>4.5368</td><td>4.8106</td><td>5.1316</td><td>3.1584</td><td>3.8209</td></tr>
+            <tr><td>DEEPTalk</td><td>2.2470</td><td>3.0330</td><td>6.3342</td><td>12.3551</td><td>0.6461</td><td>19.3849</td><td>9.5094</td><td>2.2391</td><td>18.6952</td><td>8.0939</td><td>2.1483</td></tr>
+            <tr class="ours"><td>Ours</td><td><b>1.4342</b></td><td><b>0.7787</b></td><td><b>0.5456</b></td><td><b>12.1641</b></td><td><b>0.7520</b></td><td><b>3.7479</b></td><td><b>2.9547</b></td><td><b>1.5388</b></td><td><b>2.6629</b></td><td><b>2.2220</b></td><td><u>1.1145</u></td></tr>
           </tbody>
         </table>
       </div>
-      <p class="figure-caption has-text-centered">Results on RAVDESS and UTeMo are reported in the paper.</p>
+      <p class="figure-caption has-text-centered">Quantitative comparison on MLED (20 languages, 8 emotions), RAVDESS (English, 8 emotions), and UTeMo (Spanish, 7 emotions). <b>Bold</b>: best, <u>underline</u>: second best.</p>
     </div>
   </section>
 
