@@ -28,7 +28,7 @@ document.addEventListener('click', function(event) {
 
 // Close dropdown on escape key
 document.addEventListener('keydown', function(event) {
-    if (event.key === 'Escape') {
+    if (event.key === 'Escape' && document.getElementById('moreWorksDropdown')) {
         const dropdown = document.getElementById('moreWorksDropdown');
         const button = document.querySelector('.more-works-btn');
         dropdown.classList.remove('show');
